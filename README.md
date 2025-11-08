@@ -1,0 +1,2 @@
+# specialcard
+ pls jadi pls 
